@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Environment & Config (contains secrets)
+.env
+hardhat.config.ts
+
+# Build artifacts
+cache/
+artifacts/
+typechain/
+typechain-types/
+
+# Coverage
+coverage/
+coverage.json
+
+# Output files (large, regeneratable)
+example_output.json
+merkle-output.json
+out.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+
+# Misc
+*.log
+package-lock.json
